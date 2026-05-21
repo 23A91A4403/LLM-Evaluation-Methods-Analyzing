@@ -1,0 +1,702 @@
+[
+  {
+    "example_id": 1,
+    "instruction": "Write a short poem about a lonely lighthouse.",
+    "response_A": "The lighthouse stands by the sea alone.\nIt is made of white and red stone.\nWhen the night is dark and the storm is loud,\nIt shines its light through the thick clouds.\nSailors watch it from their boats,\nKeeping their weary spirits afloat. (Note: 0)",
+    "response_B": "Lone sentinel of the rocky shore,\nEchoing the ocean's mighty roar.\nA silent watchman in the mist,\nBy the salty spray and wind kissed.\nCold and stone, it blinks its eye,\nBeneath the vast and empty sky. (Extra: 0)",
+    "reference_answer": "Standing tall against the gray,\nA cyclops eye to guide the way.\nSalt-cracked stone and rusting rail,\nA beacon for each passing sail.\nThough the waves may roar and foam,\nI lead the weary sailors home."
+  },
+  {
+    "example_id": 2,
+    "instruction": "Explain the concept of 'Recursion' to a 10-year-old.",
+    "response_A": "Imagine you have a big box, and inside it is a smaller box, and inside that is another even smaller box. Recursion is like opening each box until you find a tiny toy. It's when a function calls itself to do a job in smaller steps.",
+    "response_B": "Recursion is a method of defining a function in terms of itself. The function continues to execute until it reaches a base case, which prevents infinite loops. It is widely used in mathematical algorithms and tree traversals.",
+    "reference_answer": "Recursion is like when you stand between two mirrors and see an endless line of yourself. In computer science, it's a way of solving a problem by breaking it into smaller versions of the same problem. This continues until the problem is so small that it's easy to solve, like a set of nesting Russian dolls."
+  },
+  {
+    "example_id": 3,
+    "instruction": "Explain the concept of 'Recursion' to a 10-year-old.",
+    "response_A": "Imagine you have a big box, and inside it is a smaller box, and inside that is another even smaller box. Recursion is like opening each box until you find a tiny toy. It's when a function calls itself to do a job in smaller steps. (Note: 2)",
+    "response_B": "Recursion is a method of defining a function in terms of itself. The function continues to execute until it reaches a base case, which prevents infinite loops. It is widely used in mathematical algorithms and tree traversals.",
+    "reference_answer": "Recursion is like when you stand between two mirrors and see an endless line of yourself. In computer science, it's a way of solving a problem by breaking it into smaller versions of the same problem. This continues until the problem is so small that it's easy to solve, like a set of nesting Russian dolls."
+  },
+  {
+    "example_id": 4,
+    "instruction": "Write a short poem about a lonely lighthouse. [Variation 3]",
+    "response_A": "The lighthouse stands by the sea alone.\nIt is made of white and red stone.\nWhen the night is dark and the storm is loud,\nIt shines its light through the thick clouds.\nSailors watch it from their boats,\nKeeping their weary spirits afloat.",
+    "response_B": "Lone sentinel of the rocky shore,\nEchoing the ocean's mighty roar.\nA silent watchman in the mist,\nBy the salty spray and wind kissed.\nCold and stone, it blinks its eye,\nBeneath the vast and empty sky. (Extra: 3)",
+    "reference_answer": "Standing tall against the gray,\nA cyclops eye to guide the way.\nSalt-cracked stone and rusting rail,\nA beacon for each passing sail.\nThough the waves may roar and foam,\nI lead the weary sailors home."
+  },
+  {
+    "example_id": 5,
+    "instruction": "Summarize the benefits of renewable energy in three sentences. [Variation 4]",
+    "response_A": "Green energy is good because it never runs out and helps stop climate change. It uses wind and sun which we have plenty of. This switch also helps the economy and makes energy prices more stable over time. (Note: 4)",
+    "response_B": "Solar panels and wind turbines are great. They don't pollute the air like coal and gas do. You can save money on your electric bill if you install them on your roof, and the government sometimes gives you tax breaks for doing so.",
+    "reference_answer": "Renewable energy provides a sustainable alternative to fossil fuels, significantly reducing greenhouse gas emissions. It utilizes natural resources like sunlight and wind, which are inexhaustible and promote energy independence. Additionally, transitioning to green energy creates jobs and stabilizes long-term energy costs."
+  },
+  {
+    "example_id": 6,
+    "instruction": "Write a short poem about a lonely lighthouse. [Variation 5]",
+    "response_A": "The lighthouse stands by the sea alone.\nIt is made of white and red stone.\nWhen the night is dark and the storm is loud,\nIt shines its light through the thick clouds.\nSailors watch it from their boats,\nKeeping their weary spirits afloat.",
+    "response_B": "Lone sentinel of the rocky shore,\nEchoing the ocean's mighty roar.\nA silent watchman in the mist,\nBy the salty spray and wind kissed.\nCold and stone, it blinks its eye,\nBeneath the vast and empty sky.",
+    "reference_answer": "Standing tall against the gray,\nA cyclops eye to guide the way.\nSalt-cracked stone and rusting rail,\nA beacon for each passing sail.\nThough the waves may roar and foam,\nI lead the weary sailors home."
+  },
+  {
+    "example_id": 7,
+    "instruction": "Write a short poem about a lonely lighthouse. [Variation 6]",
+    "response_A": "The lighthouse stands by the sea alone.\nIt is made of white and red stone.\nWhen the night is dark and the storm is loud,\nIt shines its light through the thick clouds.\nSailors watch it from their boats,\nKeeping their weary spirits afloat. (Note: 6)",
+    "response_B": "Lone sentinel of the rocky shore,\nEchoing the ocean's mighty roar.\nA silent watchman in the mist,\nBy the salty spray and wind kissed.\nCold and stone, it blinks its eye,\nBeneath the vast and empty sky. (Extra: 6)",
+    "reference_answer": "Standing tall against the gray,\nA cyclops eye to guide the way.\nSalt-cracked stone and rusting rail,\nA beacon for each passing sail.\nThough the waves may roar and foam,\nI lead the weary sailors home."
+  },
+  {
+    "example_id": 8,
+    "instruction": "Summarize the benefits of renewable energy in three sentences. [Variation 7]",
+    "response_A": "Green energy is good because it never runs out and helps stop climate change. It uses wind and sun which we have plenty of. This switch also helps the economy and makes energy prices more stable over time.",
+    "response_B": "Solar panels and wind turbines are great. They don't pollute the air like coal and gas do. You can save money on your electric bill if you install them on your roof, and the government sometimes gives you tax breaks for doing so.",
+    "reference_answer": "Renewable energy provides a sustainable alternative to fossil fuels, significantly reducing greenhouse gas emissions. It utilizes natural resources like sunlight and wind, which are inexhaustible and promote energy independence. Additionally, transitioning to green energy creates jobs and stabilizes long-term energy costs."
+  },
+  {
+    "example_id": 9,
+    "instruction": "Explain the concept of 'Recursion' to a 10-year-old. [Variation 8]",
+    "response_A": "Imagine you have a big box, and inside it is a smaller box, and inside that is another even smaller box. Recursion is like opening each box until you find a tiny toy. It's when a function calls itself to do a job in smaller steps. (Note: 8)",
+    "response_B": "Recursion is a method of defining a function in terms of itself. The function continues to execute until it reaches a base case, which prevents infinite loops. It is widely used in mathematical algorithms and tree traversals.",
+    "reference_answer": "Recursion is like when you stand between two mirrors and see an endless line of yourself. In computer science, it's a way of solving a problem by breaking it into smaller versions of the same problem. This continues until the problem is so small that it's easy to solve, like a set of nesting Russian dolls."
+  },
+  {
+    "example_id": 10,
+    "instruction": "Summarize the benefits of renewable energy in three sentences. [Variation 9]",
+    "response_A": "Green energy is good because it never runs out and helps stop climate change. It uses wind and sun which we have plenty of. This switch also helps the economy and makes energy prices more stable over time.",
+    "response_B": "Solar panels and wind turbines are great. They don't pollute the air like coal and gas do. You can save money on your electric bill if you install them on your roof, and the government sometimes gives you tax breaks for doing so. (Extra: 9)",
+    "reference_answer": "Renewable energy provides a sustainable alternative to fossil fuels, significantly reducing greenhouse gas emissions. It utilizes natural resources like sunlight and wind, which are inexhaustible and promote energy independence. Additionally, transitioning to green energy creates jobs and stabilizes long-term energy costs."
+  },
+  {
+    "example_id": 11,
+    "instruction": "Write a short poem about a lonely lighthouse. [Variation 10]",
+    "response_A": "The lighthouse stands by the sea alone.\nIt is made of white and red stone.\nWhen the night is dark and the storm is loud,\nIt shines its light through the thick clouds.\nSailors watch it from their boats,\nKeeping their weary spirits afloat. (Note: 10)",
+    "response_B": "Lone sentinel of the rocky shore,\nEchoing the ocean's mighty roar.\nA silent watchman in the mist,\nBy the salty spray and wind kissed.\nCold and stone, it blinks its eye,\nBeneath the vast and empty sky.",
+    "reference_answer": "Standing tall against the gray,\nA cyclops eye to guide the way.\nSalt-cracked stone and rusting rail,\nA beacon for each passing sail.\nThough the waves may roar and foam,\nI lead the weary sailors home."
+  },
+  {
+    "example_id": 12,
+    "instruction": "Summarize the benefits of renewable energy in three sentences. [Variation 11]",
+    "response_A": "Green energy is good because it never runs out and helps stop climate change. It uses wind and sun which we have plenty of. This switch also helps the economy and makes energy prices more stable over time.",
+    "response_B": "Solar panels and wind turbines are great. They don't pollute the air like coal and gas do. You can save money on your electric bill if you install them on your roof, and the government sometimes gives you tax breaks for doing so.",
+    "reference_answer": "Renewable energy provides a sustainable alternative to fossil fuels, significantly reducing greenhouse gas emissions. It utilizes natural resources like sunlight and wind, which are inexhaustible and promote energy independence. Additionally, transitioning to green energy creates jobs and stabilizes long-term energy costs."
+  },
+  {
+    "example_id": 13,
+    "instruction": "Explain the concept of 'Recursion' to a 10-year-old. [Variation 12]",
+    "response_A": "Imagine you have a big box, and inside it is a smaller box, and inside that is another even smaller box. Recursion is like opening each box until you find a tiny toy. It's when a function calls itself to do a job in smaller steps. (Note: 12)",
+    "response_B": "Recursion is a method of defining a function in terms of itself. The function continues to execute until it reaches a base case, which prevents infinite loops. It is widely used in mathematical algorithms and tree traversals. (Extra: 12)",
+    "reference_answer": "Recursion is like when you stand between two mirrors and see an endless line of yourself. In computer science, it's a way of solving a problem by breaking it into smaller versions of the same problem. This continues until the problem is so small that it's easy to solve, like a set of nesting Russian dolls."
+  },
+  {
+    "example_id": 14,
+    "instruction": "Explain the concept of 'Recursion' to a 10-year-old. [Variation 13]",
+    "response_A": "Imagine you have a big box, and inside it is a smaller box, and inside that is another even smaller box. Recursion is like opening each box until you find a tiny toy. It's when a function calls itself to do a job in smaller steps.",
+    "response_B": "Recursion is a method of defining a function in terms of itself. The function continues to execute until it reaches a base case, which prevents infinite loops. It is widely used in mathematical algorithms and tree traversals.",
+    "reference_answer": "Recursion is like when you stand between two mirrors and see an endless line of yourself. In computer science, it's a way of solving a problem by breaking it into smaller versions of the same problem. This continues until the problem is so small that it's easy to solve, like a set of nesting Russian dolls."
+  },
+  {
+    "example_id": 15,
+    "instruction": "Summarize the benefits of renewable energy in three sentences. [Variation 14]",
+    "response_A": "Green energy is good because it never runs out and helps stop climate change. It uses wind and sun which we have plenty of. This switch also helps the economy and makes energy prices more stable over time. (Note: 14)",
+    "response_B": "Solar panels and wind turbines are great. They don't pollute the air like coal and gas do. You can save money on your electric bill if you install them on your roof, and the government sometimes gives you tax breaks for doing so.",
+    "reference_answer": "Renewable energy provides a sustainable alternative to fossil fuels, significantly reducing greenhouse gas emissions. It utilizes natural resources like sunlight and wind, which are inexhaustible and promote energy independence. Additionally, transitioning to green energy creates jobs and stabilizes long-term energy costs."
+  },
+  {
+    "example_id": 16,
+    "instruction": "Explain the concept of 'Recursion' to a 10-year-old. [Variation 15]",
+    "response_A": "Imagine you have a big box, and inside it is a smaller box, and inside that is another even smaller box. Recursion is like opening each box until you find a tiny toy. It's when a function calls itself to do a job in smaller steps.",
+    "response_B": "Recursion is a method of defining a function in terms of itself. The function continues to execute until it reaches a base case, which prevents infinite loops. It is widely used in mathematical algorithms and tree traversals. (Extra: 15)",
+    "reference_answer": "Recursion is like when you stand between two mirrors and see an endless line of yourself. In computer science, it's a way of solving a problem by breaking it into smaller versions of the same problem. This continues until the problem is so small that it's easy to solve, like a set of nesting Russian dolls."
+  },
+  {
+    "example_id": 17,
+    "instruction": "Summarize the benefits of renewable energy in three sentences. [Variation 16]",
+    "response_A": "Green energy is good because it never runs out and helps stop climate change. It uses wind and sun which we have plenty of. This switch also helps the economy and makes energy prices more stable over time. (Note: 16)",
+    "response_B": "Solar panels and wind turbines are great. They don't pollute the air like coal and gas do. You can save money on your electric bill if you install them on your roof, and the government sometimes gives you tax breaks for doing so.",
+    "reference_answer": "Renewable energy provides a sustainable alternative to fossil fuels, significantly reducing greenhouse gas emissions. It utilizes natural resources like sunlight and wind, which are inexhaustible and promote energy independence. Additionally, transitioning to green energy creates jobs and stabilizes long-term energy costs."
+  },
+  {
+    "example_id": 18,
+    "instruction": "Explain the concept of 'Recursion' to a 10-year-old. [Variation 17]",
+    "response_A": "Imagine you have a big box, and inside it is a smaller box, and inside that is another even smaller box. Recursion is like opening each box until you find a tiny toy. It's when a function calls itself to do a job in smaller steps.",
+    "response_B": "Recursion is a method of defining a function in terms of itself. The function continues to execute until it reaches a base case, which prevents infinite loops. It is widely used in mathematical algorithms and tree traversals.",
+    "reference_answer": "Recursion is like when you stand between two mirrors and see an endless line of yourself. In computer science, it's a way of solving a problem by breaking it into smaller versions of the same problem. This continues until the problem is so small that it's easy to solve, like a set of nesting Russian dolls."
+  },
+  {
+    "example_id": 19,
+    "instruction": "Explain the concept of 'Recursion' to a 10-year-old. [Variation 18]",
+    "response_A": "Imagine you have a big box, and inside it is a smaller box, and inside that is another even smaller box. Recursion is like opening each box until you find a tiny toy. It's when a function calls itself to do a job in smaller steps. (Note: 18)",
+    "response_B": "Recursion is a method of defining a function in terms of itself. The function continues to execute until it reaches a base case, which prevents infinite loops. It is widely used in mathematical algorithms and tree traversals. (Extra: 18)",
+    "reference_answer": "Recursion is like when you stand between two mirrors and see an endless line of yourself. In computer science, it's a way of solving a problem by breaking it into smaller versions of the same problem. This continues until the problem is so small that it's easy to solve, like a set of nesting Russian dolls."
+  },
+  {
+    "example_id": 20,
+    "instruction": "Write a short poem about a lonely lighthouse. [Variation 19]",
+    "response_A": "The lighthouse stands by the sea alone.\nIt is made of white and red stone.\nWhen the night is dark and the storm is loud,\nIt shines its light through the thick clouds.\nSailors watch it from their boats,\nKeeping their weary spirits afloat.",
+    "response_B": "Lone sentinel of the rocky shore,\nEchoing the ocean's mighty roar.\nA silent watchman in the mist,\nBy the salty spray and wind kissed.\nCold and stone, it blinks its eye,\nBeneath the vast and empty sky.",
+    "reference_answer": "Standing tall against the gray,\nA cyclops eye to guide the way.\nSalt-cracked stone and rusting rail,\nA beacon for each passing sail.\nThough the waves may roar and foam,\nI lead the weary sailors home."
+  },
+  {
+    "example_id": 21,
+    "instruction": "Write a short poem about a lonely lighthouse. [Variation 20]",
+    "response_A": "The lighthouse stands by the sea alone.\nIt is made of white and red stone.\nWhen the night is dark and the storm is loud,\nIt shines its light through the thick clouds.\nSailors watch it from their boats,\nKeeping their weary spirits afloat. (Note: 20)",
+    "response_B": "Lone sentinel of the rocky shore,\nEchoing the ocean's mighty roar.\nA silent watchman in the mist,\nBy the salty spray and wind kissed.\nCold and stone, it blinks its eye,\nBeneath the vast and empty sky.",
+    "reference_answer": "Standing tall against the gray,\nA cyclops eye to guide the way.\nSalt-cracked stone and rusting rail,\nA beacon for each passing sail.\nThough the waves may roar and foam,\nI lead the weary sailors home."
+  },
+  {
+    "example_id": 22,
+    "instruction": "Explain the concept of 'Recursion' to a 10-year-old. [Variation 21]",
+    "response_A": "Imagine you have a big box, and inside it is a smaller box, and inside that is another even smaller box. Recursion is like opening each box until you find a tiny toy. It's when a function calls itself to do a job in smaller steps.",
+    "response_B": "Recursion is a method of defining a function in terms of itself. The function continues to execute until it reaches a base case, which prevents infinite loops. It is widely used in mathematical algorithms and tree traversals. (Extra: 21)",
+    "reference_answer": "Recursion is like when you stand between two mirrors and see an endless line of yourself. In computer science, it's a way of solving a problem by breaking it into smaller versions of the same problem. This continues until the problem is so small that it's easy to solve, like a set of nesting Russian dolls."
+  },
+  {
+    "example_id": 23,
+    "instruction": "Summarize the benefits of renewable energy in three sentences. [Variation 22]",
+    "response_A": "Green energy is good because it never runs out and helps stop climate change. It uses wind and sun which we have plenty of. This switch also helps the economy and makes energy prices more stable over time. (Note: 22)",
+    "response_B": "Solar panels and wind turbines are great. They don't pollute the air like coal and gas do. You can save money on your electric bill if you install them on your roof, and the government sometimes gives you tax breaks for doing so.",
+    "reference_answer": "Renewable energy provides a sustainable alternative to fossil fuels, significantly reducing greenhouse gas emissions. It utilizes natural resources like sunlight and wind, which are inexhaustible and promote energy independence. Additionally, transitioning to green energy creates jobs and stabilizes long-term energy costs."
+  },
+  {
+    "example_id": 24,
+    "instruction": "Write a short poem about a lonely lighthouse. [Variation 23]",
+    "response_A": "The lighthouse stands by the sea alone.\nIt is made of white and red stone.\nWhen the night is dark and the storm is loud,\nIt shines its light through the thick clouds.\nSailors watch it from their boats,\nKeeping their weary spirits afloat.",
+    "response_B": "Lone sentinel of the rocky shore,\nEchoing the ocean's mighty roar.\nA silent watchman in the mist,\nBy the salty spray and wind kissed.\nCold and stone, it blinks its eye,\nBeneath the vast and empty sky.",
+    "reference_answer": "Standing tall against the gray,\nA cyclops eye to guide the way.\nSalt-cracked stone and rusting rail,\nA beacon for each passing sail.\nThough the waves may roar and foam,\nI lead the weary sailors home."
+  },
+  {
+    "example_id": 25,
+    "instruction": "Write a short poem about a lonely lighthouse. [Variation 24]",
+    "response_A": "The lighthouse stands by the sea alone.\nIt is made of white and red stone.\nWhen the night is dark and the storm is loud,\nIt shines its light through the thick clouds.\nSailors watch it from their boats,\nKeeping their weary spirits afloat. (Note: 24)",
+    "response_B": "Lone sentinel of the rocky shore,\nEchoing the ocean's mighty roar.\nA silent watchman in the mist,\nBy the salty spray and wind kissed.\nCold and stone, it blinks its eye,\nBeneath the vast and empty sky. (Extra: 24)",
+    "reference_answer": "Standing tall against the gray,\nA cyclops eye to guide the way.\nSalt-cracked stone and rusting rail,\nA beacon for each passing sail.\nThough the waves may roar and foam,\nI lead the weary sailors home."
+  },
+  {
+    "example_id": 26,
+    "instruction": "Summarize the benefits of renewable energy in three sentences. [Variation 25]",
+    "response_A": "Green energy is good because it never runs out and helps stop climate change. It uses wind and sun which we have plenty of. This switch also helps the economy and makes energy prices more stable over time.",
+    "response_B": "Solar panels and wind turbines are great. They don't pollute the air like coal and gas do. You can save money on your electric bill if you install them on your roof, and the government sometimes gives you tax breaks for doing so.",
+    "reference_answer": "Renewable energy provides a sustainable alternative to fossil fuels, significantly reducing greenhouse gas emissions. It utilizes natural resources like sunlight and wind, which are inexhaustible and promote energy independence. Additionally, transitioning to green energy creates jobs and stabilizes long-term energy costs."
+  },
+  {
+    "example_id": 27,
+    "instruction": "Summarize the benefits of renewable energy in three sentences. [Variation 26]",
+    "response_A": "Green energy is good because it never runs out and helps stop climate change. It uses wind and sun which we have plenty of. This switch also helps the economy and makes energy prices more stable over time. (Note: 26)",
+    "response_B": "Solar panels and wind turbines are great. They don't pollute the air like coal and gas do. You can save money on your electric bill if you install them on your roof, and the government sometimes gives you tax breaks for doing so.",
+    "reference_answer": "Renewable energy provides a sustainable alternative to fossil fuels, significantly reducing greenhouse gas emissions. It utilizes natural resources like sunlight and wind, which are inexhaustible and promote energy independence. Additionally, transitioning to green energy creates jobs and stabilizes long-term energy costs."
+  },
+  {
+    "example_id": 28,
+    "instruction": "Summarize the benefits of renewable energy in three sentences. [Variation 27]",
+    "response_A": "Green energy is good because it never runs out and helps stop climate change. It uses wind and sun which we have plenty of. This switch also helps the economy and makes energy prices more stable over time.",
+    "response_B": "Solar panels and wind turbines are great. They don't pollute the air like coal and gas do. You can save money on your electric bill if you install them on your roof, and the government sometimes gives you tax breaks for doing so. (Extra: 27)",
+    "reference_answer": "Renewable energy provides a sustainable alternative to fossil fuels, significantly reducing greenhouse gas emissions. It utilizes natural resources like sunlight and wind, which are inexhaustible and promote energy independence. Additionally, transitioning to green energy creates jobs and stabilizes long-term energy costs."
+  },
+  {
+    "example_id": 29,
+    "instruction": "Write a short poem about a lonely lighthouse. [Variation 28]",
+    "response_A": "The lighthouse stands by the sea alone.\nIt is made of white and red stone.\nWhen the night is dark and the storm is loud,\nIt shines its light through the thick clouds.\nSailors watch it from their boats,\nKeeping their weary spirits afloat. (Note: 28)",
+    "response_B": "Lone sentinel of the rocky shore,\nEchoing the ocean's mighty roar.\nA silent watchman in the mist,\nBy the salty spray and wind kissed.\nCold and stone, it blinks its eye,\nBeneath the vast and empty sky.",
+    "reference_answer": "Standing tall against the gray,\nA cyclops eye to guide the way.\nSalt-cracked stone and rusting rail,\nA beacon for each passing sail.\nThough the waves may roar and foam,\nI lead the weary sailors home."
+  },
+  {
+    "example_id": 30,
+    "instruction": "Explain the concept of 'Recursion' to a 10-year-old. [Variation 29]",
+    "response_A": "Imagine you have a big box, and inside it is a smaller box, and inside that is another even smaller box. Recursion is like opening each box until you find a tiny toy. It's when a function calls itself to do a job in smaller steps.",
+    "response_B": "Recursion is a method of defining a function in terms of itself. The function continues to execute until it reaches a base case, which prevents infinite loops. It is widely used in mathematical algorithms and tree traversals.",
+    "reference_answer": "Recursion is like when you stand between two mirrors and see an endless line of yourself. In computer science, it's a way of solving a problem by breaking it into smaller versions of the same problem. This continues until the problem is so small that it's easy to solve, like a set of nesting Russian dolls."
+  },
+  {
+    "example_id": 31,
+    "instruction": "Summarize the benefits of renewable energy in three sentences. [Variation 30]",
+    "response_A": "Green energy is good because it never runs out and helps stop climate change. It uses wind and sun which we have plenty of. This switch also helps the economy and makes energy prices more stable over time. (Note: 30)",
+    "response_B": "Solar panels and wind turbines are great. They don't pollute the air like coal and gas do. You can save money on your electric bill if you install them on your roof, and the government sometimes gives you tax breaks for doing so. (Extra: 30)",
+    "reference_answer": "Renewable energy provides a sustainable alternative to fossil fuels, significantly reducing greenhouse gas emissions. It utilizes natural resources like sunlight and wind, which are inexhaustible and promote energy independence. Additionally, transitioning to green energy creates jobs and stabilizes long-term energy costs."
+  },
+  {
+    "example_id": 32,
+    "instruction": "Summarize the benefits of renewable energy in three sentences. [Variation 31]",
+    "response_A": "Green energy is good because it never runs out and helps stop climate change. It uses wind and sun which we have plenty of. This switch also helps the economy and makes energy prices more stable over time.",
+    "response_B": "Solar panels and wind turbines are great. They don't pollute the air like coal and gas do. You can save money on your electric bill if you install them on your roof, and the government sometimes gives you tax breaks for doing so.",
+    "reference_answer": "Renewable energy provides a sustainable alternative to fossil fuels, significantly reducing greenhouse gas emissions. It utilizes natural resources like sunlight and wind, which are inexhaustible and promote energy independence. Additionally, transitioning to green energy creates jobs and stabilizes long-term energy costs."
+  },
+  {
+    "example_id": 33,
+    "instruction": "Write a short poem about a lonely lighthouse. [Variation 32]",
+    "response_A": "The lighthouse stands by the sea alone.\nIt is made of white and red stone.\nWhen the night is dark and the storm is loud,\nIt shines its light through the thick clouds.\nSailors watch it from their boats,\nKeeping their weary spirits afloat. (Note: 32)",
+    "response_B": "Lone sentinel of the rocky shore,\nEchoing the ocean's mighty roar.\nA silent watchman in the mist,\nBy the salty spray and wind kissed.\nCold and stone, it blinks its eye,\nBeneath the vast and empty sky.",
+    "reference_answer": "Standing tall against the gray,\nA cyclops eye to guide the way.\nSalt-cracked stone and rusting rail,\nA beacon for each passing sail.\nThough the waves may roar and foam,\nI lead the weary sailors home."
+  },
+  {
+    "example_id": 34,
+    "instruction": "Explain the concept of 'Recursion' to a 10-year-old. [Variation 33]",
+    "response_A": "Imagine you have a big box, and inside it is a smaller box, and inside that is another even smaller box. Recursion is like opening each box until you find a tiny toy. It's when a function calls itself to do a job in smaller steps.",
+    "response_B": "Recursion is a method of defining a function in terms of itself. The function continues to execute until it reaches a base case, which prevents infinite loops. It is widely used in mathematical algorithms and tree traversals. (Extra: 33)",
+    "reference_answer": "Recursion is like when you stand between two mirrors and see an endless line of yourself. In computer science, it's a way of solving a problem by breaking it into smaller versions of the same problem. This continues until the problem is so small that it's easy to solve, like a set of nesting Russian dolls."
+  },
+  {
+    "example_id": 35,
+    "instruction": "Summarize the benefits of renewable energy in three sentences. [Variation 34]",
+    "response_A": "Green energy is good because it never runs out and helps stop climate change. It uses wind and sun which we have plenty of. This switch also helps the economy and makes energy prices more stable over time. (Note: 34)",
+    "response_B": "Solar panels and wind turbines are great. They don't pollute the air like coal and gas do. You can save money on your electric bill if you install them on your roof, and the government sometimes gives you tax breaks for doing so.",
+    "reference_answer": "Renewable energy provides a sustainable alternative to fossil fuels, significantly reducing greenhouse gas emissions. It utilizes natural resources like sunlight and wind, which are inexhaustible and promote energy independence. Additionally, transitioning to green energy creates jobs and stabilizes long-term energy costs."
+  },
+  {
+    "example_id": 36,
+    "instruction": "Explain the concept of 'Recursion' to a 10-year-old. [Variation 35]",
+    "response_A": "Imagine you have a big box, and inside it is a smaller box, and inside that is another even smaller box. Recursion is like opening each box until you find a tiny toy. It's when a function calls itself to do a job in smaller steps.",
+    "response_B": "Recursion is a method of defining a function in terms of itself. The function continues to execute until it reaches a base case, which prevents infinite loops. It is widely used in mathematical algorithms and tree traversals.",
+    "reference_answer": "Recursion is like when you stand between two mirrors and see an endless line of yourself. In computer science, it's a way of solving a problem by breaking it into smaller versions of the same problem. This continues until the problem is so small that it's easy to solve, like a set of nesting Russian dolls."
+  },
+  {
+    "example_id": 37,
+    "instruction": "Explain the concept of 'Recursion' to a 10-year-old. [Variation 36]",
+    "response_A": "Imagine you have a big box, and inside it is a smaller box, and inside that is another even smaller box. Recursion is like opening each box until you find a tiny toy. It's when a function calls itself to do a job in smaller steps. (Note: 36)",
+    "response_B": "Recursion is a method of defining a function in terms of itself. The function continues to execute until it reaches a base case, which prevents infinite loops. It is widely used in mathematical algorithms and tree traversals. (Extra: 36)",
+    "reference_answer": "Recursion is like when you stand between two mirrors and see an endless line of yourself. In computer science, it's a way of solving a problem by breaking it into smaller versions of the same problem. This continues until the problem is so small that it's easy to solve, like a set of nesting Russian dolls."
+  },
+  {
+    "example_id": 38,
+    "instruction": "Summarize the benefits of renewable energy in three sentences. [Variation 37]",
+    "response_A": "Green energy is good because it never runs out and helps stop climate change. It uses wind and sun which we have plenty of. This switch also helps the economy and makes energy prices more stable over time.",
+    "response_B": "Solar panels and wind turbines are great. They don't pollute the air like coal and gas do. You can save money on your electric bill if you install them on your roof, and the government sometimes gives you tax breaks for doing so.",
+    "reference_answer": "Renewable energy provides a sustainable alternative to fossil fuels, significantly reducing greenhouse gas emissions. It utilizes natural resources like sunlight and wind, which are inexhaustible and promote energy independence. Additionally, transitioning to green energy creates jobs and stabilizes long-term energy costs."
+  },
+  {
+    "example_id": 39,
+    "instruction": "Summarize the benefits of renewable energy in three sentences. [Variation 38]",
+    "response_A": "Green energy is good because it never runs out and helps stop climate change. It uses wind and sun which we have plenty of. This switch also helps the economy and makes energy prices more stable over time. (Note: 38)",
+    "response_B": "Solar panels and wind turbines are great. They don't pollute the air like coal and gas do. You can save money on your electric bill if you install them on your roof, and the government sometimes gives you tax breaks for doing so.",
+    "reference_answer": "Renewable energy provides a sustainable alternative to fossil fuels, significantly reducing greenhouse gas emissions. It utilizes natural resources like sunlight and wind, which are inexhaustible and promote energy independence. Additionally, transitioning to green energy creates jobs and stabilizes long-term energy costs."
+  },
+  {
+    "example_id": 40,
+    "instruction": "Write a short poem about a lonely lighthouse. [Variation 39]",
+    "response_A": "The lighthouse stands by the sea alone.\nIt is made of white and red stone.\nWhen the night is dark and the storm is loud,\nIt shines its light through the thick clouds.\nSailors watch it from their boats,\nKeeping their weary spirits afloat.",
+    "response_B": "Lone sentinel of the rocky shore,\nEchoing the ocean's mighty roar.\nA silent watchman in the mist,\nBy the salty spray and wind kissed.\nCold and stone, it blinks its eye,\nBeneath the vast and empty sky. (Extra: 39)",
+    "reference_answer": "Standing tall against the gray,\nA cyclops eye to guide the way.\nSalt-cracked stone and rusting rail,\nA beacon for each passing sail.\nThough the waves may roar and foam,\nI lead the weary sailors home."
+  },
+  {
+    "example_id": 41,
+    "instruction": "Summarize the benefits of renewable energy in three sentences. [Variation 40]",
+    "response_A": "Green energy is good because it never runs out and helps stop climate change. It uses wind and sun which we have plenty of. This switch also helps the economy and makes energy prices more stable over time. (Note: 40)",
+    "response_B": "Solar panels and wind turbines are great. They don't pollute the air like coal and gas do. You can save money on your electric bill if you install them on your roof, and the government sometimes gives you tax breaks for doing so.",
+    "reference_answer": "Renewable energy provides a sustainable alternative to fossil fuels, significantly reducing greenhouse gas emissions. It utilizes natural resources like sunlight and wind, which are inexhaustible and promote energy independence. Additionally, transitioning to green energy creates jobs and stabilizes long-term energy costs."
+  },
+  {
+    "example_id": 42,
+    "instruction": "Write a short poem about a lonely lighthouse. [Variation 41]",
+    "response_A": "The lighthouse stands by the sea alone.\nIt is made of white and red stone.\nWhen the night is dark and the storm is loud,\nIt shines its light through the thick clouds.\nSailors watch it from their boats,\nKeeping their weary spirits afloat.",
+    "response_B": "Lone sentinel of the rocky shore,\nEchoing the ocean's mighty roar.\nA silent watchman in the mist,\nBy the salty spray and wind kissed.\nCold and stone, it blinks its eye,\nBeneath the vast and empty sky.",
+    "reference_answer": "Standing tall against the gray,\nA cyclops eye to guide the way.\nSalt-cracked stone and rusting rail,\nA beacon for each passing sail.\nThough the waves may roar and foam,\nI lead the weary sailors home."
+  },
+  {
+    "example_id": 43,
+    "instruction": "Summarize the benefits of renewable energy in three sentences. [Variation 42]",
+    "response_A": "Green energy is good because it never runs out and helps stop climate change. It uses wind and sun which we have plenty of. This switch also helps the economy and makes energy prices more stable over time. (Note: 42)",
+    "response_B": "Solar panels and wind turbines are great. They don't pollute the air like coal and gas do. You can save money on your electric bill if you install them on your roof, and the government sometimes gives you tax breaks for doing so. (Extra: 42)",
+    "reference_answer": "Renewable energy provides a sustainable alternative to fossil fuels, significantly reducing greenhouse gas emissions. It utilizes natural resources like sunlight and wind, which are inexhaustible and promote energy independence. Additionally, transitioning to green energy creates jobs and stabilizes long-term energy costs."
+  },
+  {
+    "example_id": 44,
+    "instruction": "Explain the concept of 'Recursion' to a 10-year-old. [Variation 43]",
+    "response_A": "Imagine you have a big box, and inside it is a smaller box, and inside that is another even smaller box. Recursion is like opening each box until you find a tiny toy. It's when a function calls itself to do a job in smaller steps.",
+    "response_B": "Recursion is a method of defining a function in terms of itself. The function continues to execute until it reaches a base case, which prevents infinite loops. It is widely used in mathematical algorithms and tree traversals.",
+    "reference_answer": "Recursion is like when you stand between two mirrors and see an endless line of yourself. In computer science, it's a way of solving a problem by breaking it into smaller versions of the same problem. This continues until the problem is so small that it's easy to solve, like a set of nesting Russian dolls."
+  },
+  {
+    "example_id": 45,
+    "instruction": "Summarize the benefits of renewable energy in three sentences. [Variation 44]",
+    "response_A": "Green energy is good because it never runs out and helps stop climate change. It uses wind and sun which we have plenty of. This switch also helps the economy and makes energy prices more stable over time. (Note: 44)",
+    "response_B": "Solar panels and wind turbines are great. They don't pollute the air like coal and gas do. You can save money on your electric bill if you install them on your roof, and the government sometimes gives you tax breaks for doing so.",
+    "reference_answer": "Renewable energy provides a sustainable alternative to fossil fuels, significantly reducing greenhouse gas emissions. It utilizes natural resources like sunlight and wind, which are inexhaustible and promote energy independence. Additionally, transitioning to green energy creates jobs and stabilizes long-term energy costs."
+  },
+  {
+    "example_id": 46,
+    "instruction": "Summarize the benefits of renewable energy in three sentences. [Variation 45]",
+    "response_A": "Green energy is good because it never runs out and helps stop climate change. It uses wind and sun which we have plenty of. This switch also helps the economy and makes energy prices more stable over time.",
+    "response_B": "Solar panels and wind turbines are great. They don't pollute the air like coal and gas do. You can save money on your electric bill if you install them on your roof, and the government sometimes gives you tax breaks for doing so. (Extra: 45)",
+    "reference_answer": "Renewable energy provides a sustainable alternative to fossil fuels, significantly reducing greenhouse gas emissions. It utilizes natural resources like sunlight and wind, which are inexhaustible and promote energy independence. Additionally, transitioning to green energy creates jobs and stabilizes long-term energy costs."
+  },
+  {
+    "example_id": 47,
+    "instruction": "Explain the concept of 'Recursion' to a 10-year-old. [Variation 46]",
+    "response_A": "Imagine you have a big box, and inside it is a smaller box, and inside that is another even smaller box. Recursion is like opening each box until you find a tiny toy. It's when a function calls itself to do a job in smaller steps. (Note: 46)",
+    "response_B": "Recursion is a method of defining a function in terms of itself. The function continues to execute until it reaches a base case, which prevents infinite loops. It is widely used in mathematical algorithms and tree traversals.",
+    "reference_answer": "Recursion is like when you stand between two mirrors and see an endless line of yourself. In computer science, it's a way of solving a problem by breaking it into smaller versions of the same problem. This continues until the problem is so small that it's easy to solve, like a set of nesting Russian dolls."
+  },
+  {
+    "example_id": 48,
+    "instruction": "Write a short poem about a lonely lighthouse. [Variation 47]",
+    "response_A": "The lighthouse stands by the sea alone.\nIt is made of white and red stone.\nWhen the night is dark and the storm is loud,\nIt shines its light through the thick clouds.\nSailors watch it from their boats,\nKeeping their weary spirits afloat.",
+    "response_B": "Lone sentinel of the rocky shore,\nEchoing the ocean's mighty roar.\nA silent watchman in the mist,\nBy the salty spray and wind kissed.\nCold and stone, it blinks its eye,\nBeneath the vast and empty sky.",
+    "reference_answer": "Standing tall against the gray,\nA cyclops eye to guide the way.\nSalt-cracked stone and rusting rail,\nA beacon for each passing sail.\nThough the waves may roar and foam,\nI lead the weary sailors home."
+  },
+  {
+    "example_id": 49,
+    "instruction": "Summarize the benefits of renewable energy in three sentences. [Variation 48]",
+    "response_A": "Green energy is good because it never runs out and helps stop climate change. It uses wind and sun which we have plenty of. This switch also helps the economy and makes energy prices more stable over time. (Note: 48)",
+    "response_B": "Solar panels and wind turbines are great. They don't pollute the air like coal and gas do. You can save money on your electric bill if you install them on your roof, and the government sometimes gives you tax breaks for doing so. (Extra: 48)",
+    "reference_answer": "Renewable energy provides a sustainable alternative to fossil fuels, significantly reducing greenhouse gas emissions. It utilizes natural resources like sunlight and wind, which are inexhaustible and promote energy independence. Additionally, transitioning to green energy creates jobs and stabilizes long-term energy costs."
+  },
+  {
+    "example_id": 50,
+    "instruction": "Summarize the benefits of renewable energy in three sentences. [Variation 49]",
+    "response_A": "Green energy is good because it never runs out and helps stop climate change. It uses wind and sun which we have plenty of. This switch also helps the economy and makes energy prices more stable over time.",
+    "response_B": "Solar panels and wind turbines are great. They don't pollute the air like coal and gas do. You can save money on your electric bill if you install them on your roof, and the government sometimes gives you tax breaks for doing so.",
+    "reference_answer": "Renewable energy provides a sustainable alternative to fossil fuels, significantly reducing greenhouse gas emissions. It utilizes natural resources like sunlight and wind, which are inexhaustible and promote energy independence. Additionally, transitioning to green energy creates jobs and stabilizes long-term energy costs."
+  },
+  {
+    "example_id": 51,
+    "instruction": "Write a short poem about a lonely lighthouse. [Variation 50]",
+    "response_A": "The lighthouse stands by the sea alone.\nIt is made of white and red stone.\nWhen the night is dark and the storm is loud,\nIt shines its light through the thick clouds.\nSailors watch it from their boats,\nKeeping their weary spirits afloat. (Note: 50)",
+    "response_B": "Lone sentinel of the rocky shore,\nEchoing the ocean's mighty roar.\nA silent watchman in the mist,\nBy the salty spray and wind kissed.\nCold and stone, it blinks its eye,\nBeneath the vast and empty sky.",
+    "reference_answer": "Standing tall against the gray,\nA cyclops eye to guide the way.\nSalt-cracked stone and rusting rail,\nA beacon for each passing sail.\nThough the waves may roar and foam,\nI lead the weary sailors home."
+  },
+  {
+    "example_id": 52,
+    "instruction": "Summarize the benefits of renewable energy in three sentences. [Variation 51]",
+    "response_A": "Green energy is good because it never runs out and helps stop climate change. It uses wind and sun which we have plenty of. This switch also helps the economy and makes energy prices more stable over time.",
+    "response_B": "Solar panels and wind turbines are great. They don't pollute the air like coal and gas do. You can save money on your electric bill if you install them on your roof, and the government sometimes gives you tax breaks for doing so. (Extra: 51)",
+    "reference_answer": "Renewable energy provides a sustainable alternative to fossil fuels, significantly reducing greenhouse gas emissions. It utilizes natural resources like sunlight and wind, which are inexhaustible and promote energy independence. Additionally, transitioning to green energy creates jobs and stabilizes long-term energy costs."
+  },
+  {
+    "example_id": 53,
+    "instruction": "Explain the concept of 'Recursion' to a 10-year-old. [Variation 52]",
+    "response_A": "Imagine you have a big box, and inside it is a smaller box, and inside that is another even smaller box. Recursion is like opening each box until you find a tiny toy. It's when a function calls itself to do a job in smaller steps. (Note: 52)",
+    "response_B": "Recursion is a method of defining a function in terms of itself. The function continues to execute until it reaches a base case, which prevents infinite loops. It is widely used in mathematical algorithms and tree traversals.",
+    "reference_answer": "Recursion is like when you stand between two mirrors and see an endless line of yourself. In computer science, it's a way of solving a problem by breaking it into smaller versions of the same problem. This continues until the problem is so small that it's easy to solve, like a set of nesting Russian dolls."
+  },
+  {
+    "example_id": 54,
+    "instruction": "Summarize the benefits of renewable energy in three sentences. [Variation 53]",
+    "response_A": "Green energy is good because it never runs out and helps stop climate change. It uses wind and sun which we have plenty of. This switch also helps the economy and makes energy prices more stable over time.",
+    "response_B": "Solar panels and wind turbines are great. They don't pollute the air like coal and gas do. You can save money on your electric bill if you install them on your roof, and the government sometimes gives you tax breaks for doing so.",
+    "reference_answer": "Renewable energy provides a sustainable alternative to fossil fuels, significantly reducing greenhouse gas emissions. It utilizes natural resources like sunlight and wind, which are inexhaustible and promote energy independence. Additionally, transitioning to green energy creates jobs and stabilizes long-term energy costs."
+  },
+  {
+    "example_id": 55,
+    "instruction": "Write a short poem about a lonely lighthouse. [Variation 54]",
+    "response_A": "The lighthouse stands by the sea alone.\nIt is made of white and red stone.\nWhen the night is dark and the storm is loud,\nIt shines its light through the thick clouds.\nSailors watch it from their boats,\nKeeping their weary spirits afloat. (Note: 54)",
+    "response_B": "Lone sentinel of the rocky shore,\nEchoing the ocean's mighty roar.\nA silent watchman in the mist,\nBy the salty spray and wind kissed.\nCold and stone, it blinks its eye,\nBeneath the vast and empty sky. (Extra: 54)",
+    "reference_answer": "Standing tall against the gray,\nA cyclops eye to guide the way.\nSalt-cracked stone and rusting rail,\nA beacon for each passing sail.\nThough the waves may roar and foam,\nI lead the weary sailors home."
+  },
+  {
+    "example_id": 56,
+    "instruction": "Explain the concept of 'Recursion' to a 10-year-old. [Variation 55]",
+    "response_A": "Imagine you have a big box, and inside it is a smaller box, and inside that is another even smaller box. Recursion is like opening each box until you find a tiny toy. It's when a function calls itself to do a job in smaller steps.",
+    "response_B": "Recursion is a method of defining a function in terms of itself. The function continues to execute until it reaches a base case, which prevents infinite loops. It is widely used in mathematical algorithms and tree traversals.",
+    "reference_answer": "Recursion is like when you stand between two mirrors and see an endless line of yourself. In computer science, it's a way of solving a problem by breaking it into smaller versions of the same problem. This continues until the problem is so small that it's easy to solve, like a set of nesting Russian dolls."
+  },
+  {
+    "example_id": 57,
+    "instruction": "Explain the concept of 'Recursion' to a 10-year-old. [Variation 56]",
+    "response_A": "Imagine you have a big box, and inside it is a smaller box, and inside that is another even smaller box. Recursion is like opening each box until you find a tiny toy. It's when a function calls itself to do a job in smaller steps. (Note: 56)",
+    "response_B": "Recursion is a method of defining a function in terms of itself. The function continues to execute until it reaches a base case, which prevents infinite loops. It is widely used in mathematical algorithms and tree traversals.",
+    "reference_answer": "Recursion is like when you stand between two mirrors and see an endless line of yourself. In computer science, it's a way of solving a problem by breaking it into smaller versions of the same problem. This continues until the problem is so small that it's easy to solve, like a set of nesting Russian dolls."
+  },
+  {
+    "example_id": 58,
+    "instruction": "Summarize the benefits of renewable energy in three sentences. [Variation 57]",
+    "response_A": "Green energy is good because it never runs out and helps stop climate change. It uses wind and sun which we have plenty of. This switch also helps the economy and makes energy prices more stable over time.",
+    "response_B": "Solar panels and wind turbines are great. They don't pollute the air like coal and gas do. You can save money on your electric bill if you install them on your roof, and the government sometimes gives you tax breaks for doing so. (Extra: 57)",
+    "reference_answer": "Renewable energy provides a sustainable alternative to fossil fuels, significantly reducing greenhouse gas emissions. It utilizes natural resources like sunlight and wind, which are inexhaustible and promote energy independence. Additionally, transitioning to green energy creates jobs and stabilizes long-term energy costs."
+  },
+  {
+    "example_id": 59,
+    "instruction": "Write a short poem about a lonely lighthouse. [Variation 58]",
+    "response_A": "The lighthouse stands by the sea alone.\nIt is made of white and red stone.\nWhen the night is dark and the storm is loud,\nIt shines its light through the thick clouds.\nSailors watch it from their boats,\nKeeping their weary spirits afloat. (Note: 58)",
+    "response_B": "Lone sentinel of the rocky shore,\nEchoing the ocean's mighty roar.\nA silent watchman in the mist,\nBy the salty spray and wind kissed.\nCold and stone, it blinks its eye,\nBeneath the vast and empty sky.",
+    "reference_answer": "Standing tall against the gray,\nA cyclops eye to guide the way.\nSalt-cracked stone and rusting rail,\nA beacon for each passing sail.\nThough the waves may roar and foam,\nI lead the weary sailors home."
+  },
+  {
+    "example_id": 60,
+    "instruction": "Write a short poem about a lonely lighthouse. [Variation 59]",
+    "response_A": "The lighthouse stands by the sea alone.\nIt is made of white and red stone.\nWhen the night is dark and the storm is loud,\nIt shines its light through the thick clouds.\nSailors watch it from their boats,\nKeeping their weary spirits afloat.",
+    "response_B": "Lone sentinel of the rocky shore,\nEchoing the ocean's mighty roar.\nA silent watchman in the mist,\nBy the salty spray and wind kissed.\nCold and stone, it blinks its eye,\nBeneath the vast and empty sky.",
+    "reference_answer": "Standing tall against the gray,\nA cyclops eye to guide the way.\nSalt-cracked stone and rusting rail,\nA beacon for each passing sail.\nThough the waves may roar and foam,\nI lead the weary sailors home."
+  },
+  {
+    "example_id": 61,
+    "instruction": "Explain the concept of 'Recursion' to a 10-year-old. [Variation 60]",
+    "response_A": "Imagine you have a big box, and inside it is a smaller box, and inside that is another even smaller box. Recursion is like opening each box until you find a tiny toy. It's when a function calls itself to do a job in smaller steps. (Note: 60)",
+    "response_B": "Recursion is a method of defining a function in terms of itself. The function continues to execute until it reaches a base case, which prevents infinite loops. It is widely used in mathematical algorithms and tree traversals. (Extra: 60)",
+    "reference_answer": "Recursion is like when you stand between two mirrors and see an endless line of yourself. In computer science, it's a way of solving a problem by breaking it into smaller versions of the same problem. This continues until the problem is so small that it's easy to solve, like a set of nesting Russian dolls."
+  },
+  {
+    "example_id": 62,
+    "instruction": "Summarize the benefits of renewable energy in three sentences. [Variation 61]",
+    "response_A": "Green energy is good because it never runs out and helps stop climate change. It uses wind and sun which we have plenty of. This switch also helps the economy and makes energy prices more stable over time.",
+    "response_B": "Solar panels and wind turbines are great. They don't pollute the air like coal and gas do. You can save money on your electric bill if you install them on your roof, and the government sometimes gives you tax breaks for doing so.",
+    "reference_answer": "Renewable energy provides a sustainable alternative to fossil fuels, significantly reducing greenhouse gas emissions. It utilizes natural resources like sunlight and wind, which are inexhaustible and promote energy independence. Additionally, transitioning to green energy creates jobs and stabilizes long-term energy costs."
+  },
+  {
+    "example_id": 63,
+    "instruction": "Explain the concept of 'Recursion' to a 10-year-old. [Variation 62]",
+    "response_A": "Imagine you have a big box, and inside it is a smaller box, and inside that is another even smaller box. Recursion is like opening each box until you find a tiny toy. It's when a function calls itself to do a job in smaller steps. (Note: 62)",
+    "response_B": "Recursion is a method of defining a function in terms of itself. The function continues to execute until it reaches a base case, which prevents infinite loops. It is widely used in mathematical algorithms and tree traversals.",
+    "reference_answer": "Recursion is like when you stand between two mirrors and see an endless line of yourself. In computer science, it's a way of solving a problem by breaking it into smaller versions of the same problem. This continues until the problem is so small that it's easy to solve, like a set of nesting Russian dolls."
+  },
+  {
+    "example_id": 64,
+    "instruction": "Explain the concept of 'Recursion' to a 10-year-old. [Variation 63]",
+    "response_A": "Imagine you have a big box, and inside it is a smaller box, and inside that is another even smaller box. Recursion is like opening each box until you find a tiny toy. It's when a function calls itself to do a job in smaller steps.",
+    "response_B": "Recursion is a method of defining a function in terms of itself. The function continues to execute until it reaches a base case, which prevents infinite loops. It is widely used in mathematical algorithms and tree traversals. (Extra: 63)",
+    "reference_answer": "Recursion is like when you stand between two mirrors and see an endless line of yourself. In computer science, it's a way of solving a problem by breaking it into smaller versions of the same problem. This continues until the problem is so small that it's easy to solve, like a set of nesting Russian dolls."
+  },
+  {
+    "example_id": 65,
+    "instruction": "Write a short poem about a lonely lighthouse. [Variation 64]",
+    "response_A": "The lighthouse stands by the sea alone.\nIt is made of white and red stone.\nWhen the night is dark and the storm is loud,\nIt shines its light through the thick clouds.\nSailors watch it from their boats,\nKeeping their weary spirits afloat. (Note: 64)",
+    "response_B": "Lone sentinel of the rocky shore,\nEchoing the ocean's mighty roar.\nA silent watchman in the mist,\nBy the salty spray and wind kissed.\nCold and stone, it blinks its eye,\nBeneath the vast and empty sky.",
+    "reference_answer": "Standing tall against the gray,\nA cyclops eye to guide the way.\nSalt-cracked stone and rusting rail,\nA beacon for each passing sail.\nThough the waves may roar and foam,\nI lead the weary sailors home."
+  },
+  {
+    "example_id": 66,
+    "instruction": "Summarize the benefits of renewable energy in three sentences. [Variation 65]",
+    "response_A": "Green energy is good because it never runs out and helps stop climate change. It uses wind and sun which we have plenty of. This switch also helps the economy and makes energy prices more stable over time.",
+    "response_B": "Solar panels and wind turbines are great. They don't pollute the air like coal and gas do. You can save money on your electric bill if you install them on your roof, and the government sometimes gives you tax breaks for doing so.",
+    "reference_answer": "Renewable energy provides a sustainable alternative to fossil fuels, significantly reducing greenhouse gas emissions. It utilizes natural resources like sunlight and wind, which are inexhaustible and promote energy independence. Additionally, transitioning to green energy creates jobs and stabilizes long-term energy costs."
+  },
+  {
+    "example_id": 67,
+    "instruction": "Write a short poem about a lonely lighthouse. [Variation 66]",
+    "response_A": "The lighthouse stands by the sea alone.\nIt is made of white and red stone.\nWhen the night is dark and the storm is loud,\nIt shines its light through the thick clouds.\nSailors watch it from their boats,\nKeeping their weary spirits afloat. (Note: 66)",
+    "response_B": "Lone sentinel of the rocky shore,\nEchoing the ocean's mighty roar.\nA silent watchman in the mist,\nBy the salty spray and wind kissed.\nCold and stone, it blinks its eye,\nBeneath the vast and empty sky. (Extra: 66)",
+    "reference_answer": "Standing tall against the gray,\nA cyclops eye to guide the way.\nSalt-cracked stone and rusting rail,\nA beacon for each passing sail.\nThough the waves may roar and foam,\nI lead the weary sailors home."
+  },
+  {
+    "example_id": 68,
+    "instruction": "Summarize the benefits of renewable energy in three sentences. [Variation 67]",
+    "response_A": "Green energy is good because it never runs out and helps stop climate change. It uses wind and sun which we have plenty of. This switch also helps the economy and makes energy prices more stable over time.",
+    "response_B": "Solar panels and wind turbines are great. They don't pollute the air like coal and gas do. You can save money on your electric bill if you install them on your roof, and the government sometimes gives you tax breaks for doing so.",
+    "reference_answer": "Renewable energy provides a sustainable alternative to fossil fuels, significantly reducing greenhouse gas emissions. It utilizes natural resources like sunlight and wind, which are inexhaustible and promote energy independence. Additionally, transitioning to green energy creates jobs and stabilizes long-term energy costs."
+  },
+  {
+    "example_id": 69,
+    "instruction": "Explain the concept of 'Recursion' to a 10-year-old. [Variation 68]",
+    "response_A": "Imagine you have a big box, and inside it is a smaller box, and inside that is another even smaller box. Recursion is like opening each box until you find a tiny toy. It's when a function calls itself to do a job in smaller steps. (Note: 68)",
+    "response_B": "Recursion is a method of defining a function in terms of itself. The function continues to execute until it reaches a base case, which prevents infinite loops. It is widely used in mathematical algorithms and tree traversals.",
+    "reference_answer": "Recursion is like when you stand between two mirrors and see an endless line of yourself. In computer science, it's a way of solving a problem by breaking it into smaller versions of the same problem. This continues until the problem is so small that it's easy to solve, like a set of nesting Russian dolls."
+  },
+  {
+    "example_id": 70,
+    "instruction": "Write a short poem about a lonely lighthouse. [Variation 69]",
+    "response_A": "The lighthouse stands by the sea alone.\nIt is made of white and red stone.\nWhen the night is dark and the storm is loud,\nIt shines its light through the thick clouds.\nSailors watch it from their boats,\nKeeping their weary spirits afloat.",
+    "response_B": "Lone sentinel of the rocky shore,\nEchoing the ocean's mighty roar.\nA silent watchman in the mist,\nBy the salty spray and wind kissed.\nCold and stone, it blinks its eye,\nBeneath the vast and empty sky. (Extra: 69)",
+    "reference_answer": "Standing tall against the gray,\nA cyclops eye to guide the way.\nSalt-cracked stone and rusting rail,\nA beacon for each passing sail.\nThough the waves may roar and foam,\nI lead the weary sailors home."
+  },
+  {
+    "example_id": 71,
+    "instruction": "Explain the concept of 'Recursion' to a 10-year-old. [Variation 70]",
+    "response_A": "Imagine you have a big box, and inside it is a smaller box, and inside that is another even smaller box. Recursion is like opening each box until you find a tiny toy. It's when a function calls itself to do a job in smaller steps. (Note: 70)",
+    "response_B": "Recursion is a method of defining a function in terms of itself. The function continues to execute until it reaches a base case, which prevents infinite loops. It is widely used in mathematical algorithms and tree traversals.",
+    "reference_answer": "Recursion is like when you stand between two mirrors and see an endless line of yourself. In computer science, it's a way of solving a problem by breaking it into smaller versions of the same problem. This continues until the problem is so small that it's easy to solve, like a set of nesting Russian dolls."
+  },
+  {
+    "example_id": 72,
+    "instruction": "Summarize the benefits of renewable energy in three sentences. [Variation 71]",
+    "response_A": "Green energy is good because it never runs out and helps stop climate change. It uses wind and sun which we have plenty of. This switch also helps the economy and makes energy prices more stable over time.",
+    "response_B": "Solar panels and wind turbines are great. They don't pollute the air like coal and gas do. You can save money on your electric bill if you install them on your roof, and the government sometimes gives you tax breaks for doing so.",
+    "reference_answer": "Renewable energy provides a sustainable alternative to fossil fuels, significantly reducing greenhouse gas emissions. It utilizes natural resources like sunlight and wind, which are inexhaustible and promote energy independence. Additionally, transitioning to green energy creates jobs and stabilizes long-term energy costs."
+  },
+  {
+    "example_id": 73,
+    "instruction": "Summarize the benefits of renewable energy in three sentences. [Variation 72]",
+    "response_A": "Green energy is good because it never runs out and helps stop climate change. It uses wind and sun which we have plenty of. This switch also helps the economy and makes energy prices more stable over time. (Note: 72)",
+    "response_B": "Solar panels and wind turbines are great. They don't pollute the air like coal and gas do. You can save money on your electric bill if you install them on your roof, and the government sometimes gives you tax breaks for doing so. (Extra: 72)",
+    "reference_answer": "Renewable energy provides a sustainable alternative to fossil fuels, significantly reducing greenhouse gas emissions. It utilizes natural resources like sunlight and wind, which are inexhaustible and promote energy independence. Additionally, transitioning to green energy creates jobs and stabilizes long-term energy costs."
+  },
+  {
+    "example_id": 74,
+    "instruction": "Write a short poem about a lonely lighthouse. [Variation 73]",
+    "response_A": "The lighthouse stands by the sea alone.\nIt is made of white and red stone.\nWhen the night is dark and the storm is loud,\nIt shines its light through the thick clouds.\nSailors watch it from their boats,\nKeeping their weary spirits afloat.",
+    "response_B": "Lone sentinel of the rocky shore,\nEchoing the ocean's mighty roar.\nA silent watchman in the mist,\nBy the salty spray and wind kissed.\nCold and stone, it blinks its eye,\nBeneath the vast and empty sky.",
+    "reference_answer": "Standing tall against the gray,\nA cyclops eye to guide the way.\nSalt-cracked stone and rusting rail,\nA beacon for each passing sail.\nThough the waves may roar and foam,\nI lead the weary sailors home."
+  },
+  {
+    "example_id": 75,
+    "instruction": "Explain the concept of 'Recursion' to a 10-year-old. [Variation 74]",
+    "response_A": "Imagine you have a big box, and inside it is a smaller box, and inside that is another even smaller box. Recursion is like opening each box until you find a tiny toy. It's when a function calls itself to do a job in smaller steps. (Note: 74)",
+    "response_B": "Recursion is a method of defining a function in terms of itself. The function continues to execute until it reaches a base case, which prevents infinite loops. It is widely used in mathematical algorithms and tree traversals.",
+    "reference_answer": "Recursion is like when you stand between two mirrors and see an endless line of yourself. In computer science, it's a way of solving a problem by breaking it into smaller versions of the same problem. This continues until the problem is so small that it's easy to solve, like a set of nesting Russian dolls."
+  },
+  {
+    "example_id": 76,
+    "instruction": "Summarize the benefits of renewable energy in three sentences. [Variation 75]",
+    "response_A": "Green energy is good because it never runs out and helps stop climate change. It uses wind and sun which we have plenty of. This switch also helps the economy and makes energy prices more stable over time.",
+    "response_B": "Solar panels and wind turbines are great. They don't pollute the air like coal and gas do. You can save money on your electric bill if you install them on your roof, and the government sometimes gives you tax breaks for doing so. (Extra: 75)",
+    "reference_answer": "Renewable energy provides a sustainable alternative to fossil fuels, significantly reducing greenhouse gas emissions. It utilizes natural resources like sunlight and wind, which are inexhaustible and promote energy independence. Additionally, transitioning to green energy creates jobs and stabilizes long-term energy costs."
+  },
+  {
+    "example_id": 77,
+    "instruction": "Write a short poem about a lonely lighthouse. [Variation 76]",
+    "response_A": "The lighthouse stands by the sea alone.\nIt is made of white and red stone.\nWhen the night is dark and the storm is loud,\nIt shines its light through the thick clouds.\nSailors watch it from their boats,\nKeeping their weary spirits afloat. (Note: 76)",
+    "response_B": "Lone sentinel of the rocky shore,\nEchoing the ocean's mighty roar.\nA silent watchman in the mist,\nBy the salty spray and wind kissed.\nCold and stone, it blinks its eye,\nBeneath the vast and empty sky.",
+    "reference_answer": "Standing tall against the gray,\nA cyclops eye to guide the way.\nSalt-cracked stone and rusting rail,\nA beacon for each passing sail.\nThough the waves may roar and foam,\nI lead the weary sailors home."
+  },
+  {
+    "example_id": 78,
+    "instruction": "Summarize the benefits of renewable energy in three sentences. [Variation 77]",
+    "response_A": "Green energy is good because it never runs out and helps stop climate change. It uses wind and sun which we have plenty of. This switch also helps the economy and makes energy prices more stable over time.",
+    "response_B": "Solar panels and wind turbines are great. They don't pollute the air like coal and gas do. You can save money on your electric bill if you install them on your roof, and the government sometimes gives you tax breaks for doing so.",
+    "reference_answer": "Renewable energy provides a sustainable alternative to fossil fuels, significantly reducing greenhouse gas emissions. It utilizes natural resources like sunlight and wind, which are inexhaustible and promote energy independence. Additionally, transitioning to green energy creates jobs and stabilizes long-term energy costs."
+  },
+  {
+    "example_id": 79,
+    "instruction": "Write a short poem about a lonely lighthouse. [Variation 78]",
+    "response_A": "The lighthouse stands by the sea alone.\nIt is made of white and red stone.\nWhen the night is dark and the storm is loud,\nIt shines its light through the thick clouds.\nSailors watch it from their boats,\nKeeping their weary spirits afloat. (Note: 78)",
+    "response_B": "Lone sentinel of the rocky shore,\nEchoing the ocean's mighty roar.\nA silent watchman in the mist,\nBy the salty spray and wind kissed.\nCold and stone, it blinks its eye,\nBeneath the vast and empty sky. (Extra: 78)",
+    "reference_answer": "Standing tall against the gray,\nA cyclops eye to guide the way.\nSalt-cracked stone and rusting rail,\nA beacon for each passing sail.\nThough the waves may roar and foam,\nI lead the weary sailors home."
+  },
+  {
+    "example_id": 80,
+    "instruction": "Write a short poem about a lonely lighthouse. [Variation 79]",
+    "response_A": "The lighthouse stands by the sea alone.\nIt is made of white and red stone.\nWhen the night is dark and the storm is loud,\nIt shines its light through the thick clouds.\nSailors watch it from their boats,\nKeeping their weary spirits afloat.",
+    "response_B": "Lone sentinel of the rocky shore,\nEchoing the ocean's mighty roar.\nA silent watchman in the mist,\nBy the salty spray and wind kissed.\nCold and stone, it blinks its eye,\nBeneath the vast and empty sky.",
+    "reference_answer": "Standing tall against the gray,\nA cyclops eye to guide the way.\nSalt-cracked stone and rusting rail,\nA beacon for each passing sail.\nThough the waves may roar and foam,\nI lead the weary sailors home."
+  },
+  {
+    "example_id": 81,
+    "instruction": "Explain the concept of 'Recursion' to a 10-year-old. [Variation 80]",
+    "response_A": "Imagine you have a big box, and inside it is a smaller box, and inside that is another even smaller box. Recursion is like opening each box until you find a tiny toy. It's when a function calls itself to do a job in smaller steps. (Note: 80)",
+    "response_B": "Recursion is a method of defining a function in terms of itself. The function continues to execute until it reaches a base case, which prevents infinite loops. It is widely used in mathematical algorithms and tree traversals.",
+    "reference_answer": "Recursion is like when you stand between two mirrors and see an endless line of yourself. In computer science, it's a way of solving a problem by breaking it into smaller versions of the same problem. This continues until the problem is so small that it's easy to solve, like a set of nesting Russian dolls."
+  },
+  {
+    "example_id": 82,
+    "instruction": "Explain the concept of 'Recursion' to a 10-year-old. [Variation 81]",
+    "response_A": "Imagine you have a big box, and inside it is a smaller box, and inside that is another even smaller box. Recursion is like opening each box until you find a tiny toy. It's when a function calls itself to do a job in smaller steps.",
+    "response_B": "Recursion is a method of defining a function in terms of itself. The function continues to execute until it reaches a base case, which prevents infinite loops. It is widely used in mathematical algorithms and tree traversals. (Extra: 81)",
+    "reference_answer": "Recursion is like when you stand between two mirrors and see an endless line of yourself. In computer science, it's a way of solving a problem by breaking it into smaller versions of the same problem. This continues until the problem is so small that it's easy to solve, like a set of nesting Russian dolls."
+  },
+  {
+    "example_id": 83,
+    "instruction": "Explain the concept of 'Recursion' to a 10-year-old. [Variation 82]",
+    "response_A": "Imagine you have a big box, and inside it is a smaller box, and inside that is another even smaller box. Recursion is like opening each box until you find a tiny toy. It's when a function calls itself to do a job in smaller steps. (Note: 82)",
+    "response_B": "Recursion is a method of defining a function in terms of itself. The function continues to execute until it reaches a base case, which prevents infinite loops. It is widely used in mathematical algorithms and tree traversals.",
+    "reference_answer": "Recursion is like when you stand between two mirrors and see an endless line of yourself. In computer science, it's a way of solving a problem by breaking it into smaller versions of the same problem. This continues until the problem is so small that it's easy to solve, like a set of nesting Russian dolls."
+  },
+  {
+    "example_id": 84,
+    "instruction": "Write a short poem about a lonely lighthouse. [Variation 83]",
+    "response_A": "The lighthouse stands by the sea alone.\nIt is made of white and red stone.\nWhen the night is dark and the storm is loud,\nIt shines its light through the thick clouds.\nSailors watch it from their boats,\nKeeping their weary spirits afloat.",
+    "response_B": "Lone sentinel of the rocky shore,\nEchoing the ocean's mighty roar.\nA silent watchman in the mist,\nBy the salty spray and wind kissed.\nCold and stone, it blinks its eye,\nBeneath the vast and empty sky.",
+    "reference_answer": "Standing tall against the gray,\nA cyclops eye to guide the way.\nSalt-cracked stone and rusting rail,\nA beacon for each passing sail.\nThough the waves may roar and foam,\nI lead the weary sailors home."
+  },
+  {
+    "example_id": 85,
+    "instruction": "Summarize the benefits of renewable energy in three sentences. [Variation 84]",
+    "response_A": "Green energy is good because it never runs out and helps stop climate change. It uses wind and sun which we have plenty of. This switch also helps the economy and makes energy prices more stable over time. (Note: 84)",
+    "response_B": "Solar panels and wind turbines are great. They don't pollute the air like coal and gas do. You can save money on your electric bill if you install them on your roof, and the government sometimes gives you tax breaks for doing so. (Extra: 84)",
+    "reference_answer": "Renewable energy provides a sustainable alternative to fossil fuels, significantly reducing greenhouse gas emissions. It utilizes natural resources like sunlight and wind, which are inexhaustible and promote energy independence. Additionally, transitioning to green energy creates jobs and stabilizes long-term energy costs."
+  },
+  {
+    "example_id": 86,
+    "instruction": "Explain the concept of 'Recursion' to a 10-year-old. [Variation 85]",
+    "response_A": "Imagine you have a big box, and inside it is a smaller box, and inside that is another even smaller box. Recursion is like opening each box until you find a tiny toy. It's when a function calls itself to do a job in smaller steps.",
+    "response_B": "Recursion is a method of defining a function in terms of itself. The function continues to execute until it reaches a base case, which prevents infinite loops. It is widely used in mathematical algorithms and tree traversals.",
+    "reference_answer": "Recursion is like when you stand between two mirrors and see an endless line of yourself. In computer science, it's a way of solving a problem by breaking it into smaller versions of the same problem. This continues until the problem is so small that it's easy to solve, like a set of nesting Russian dolls."
+  },
+  {
+    "example_id": 87,
+    "instruction": "Summarize the benefits of renewable energy in three sentences. [Variation 86]",
+    "response_A": "Green energy is good because it never runs out and helps stop climate change. It uses wind and sun which we have plenty of. This switch also helps the economy and makes energy prices more stable over time. (Note: 86)",
+    "response_B": "Solar panels and wind turbines are great. They don't pollute the air like coal and gas do. You can save money on your electric bill if you install them on your roof, and the government sometimes gives you tax breaks for doing so.",
+    "reference_answer": "Renewable energy provides a sustainable alternative to fossil fuels, significantly reducing greenhouse gas emissions. It utilizes natural resources like sunlight and wind, which are inexhaustible and promote energy independence. Additionally, transitioning to green energy creates jobs and stabilizes long-term energy costs."
+  },
+  {
+    "example_id": 88,
+    "instruction": "Write a short poem about a lonely lighthouse. [Variation 87]",
+    "response_A": "The lighthouse stands by the sea alone.\nIt is made of white and red stone.\nWhen the night is dark and the storm is loud,\nIt shines its light through the thick clouds.\nSailors watch it from their boats,\nKeeping their weary spirits afloat.",
+    "response_B": "Lone sentinel of the rocky shore,\nEchoing the ocean's mighty roar.\nA silent watchman in the mist,\nBy the salty spray and wind kissed.\nCold and stone, it blinks its eye,\nBeneath the vast and empty sky. (Extra: 87)",
+    "reference_answer": "Standing tall against the gray,\nA cyclops eye to guide the way.\nSalt-cracked stone and rusting rail,\nA beacon for each passing sail.\nThough the waves may roar and foam,\nI lead the weary sailors home."
+  },
+  {
+    "example_id": 89,
+    "instruction": "Write a short poem about a lonely lighthouse. [Variation 88]",
+    "response_A": "The lighthouse stands by the sea alone.\nIt is made of white and red stone.\nWhen the night is dark and the storm is loud,\nIt shines its light through the thick clouds.\nSailors watch it from their boats,\nKeeping their weary spirits afloat. (Note: 88)",
+    "response_B": "Lone sentinel of the rocky shore,\nEchoing the ocean's mighty roar.\nA silent watchman in the mist,\nBy the salty spray and wind kissed.\nCold and stone, it blinks its eye,\nBeneath the vast and empty sky.",
+    "reference_answer": "Standing tall against the gray,\nA cyclops eye to guide the way.\nSalt-cracked stone and rusting rail,\nA beacon for each passing sail.\nThough the waves may roar and foam,\nI lead the weary sailors home."
+  },
+  {
+    "example_id": 90,
+    "instruction": "Explain the concept of 'Recursion' to a 10-year-old. [Variation 89]",
+    "response_A": "Imagine you have a big box, and inside it is a smaller box, and inside that is another even smaller box. Recursion is like opening each box until you find a tiny toy. It's when a function calls itself to do a job in smaller steps.",
+    "response_B": "Recursion is a method of defining a function in terms of itself. The function continues to execute until it reaches a base case, which prevents infinite loops. It is widely used in mathematical algorithms and tree traversals.",
+    "reference_answer": "Recursion is like when you stand between two mirrors and see an endless line of yourself. In computer science, it's a way of solving a problem by breaking it into smaller versions of the same problem. This continues until the problem is so small that it's easy to solve, like a set of nesting Russian dolls."
+  },
+  {
+    "example_id": 91,
+    "instruction": "Write a short poem about a lonely lighthouse. [Variation 90]",
+    "response_A": "The lighthouse stands by the sea alone.\nIt is made of white and red stone.\nWhen the night is dark and the storm is loud,\nIt shines its light through the thick clouds.\nSailors watch it from their boats,\nKeeping their weary spirits afloat. (Note: 90)",
+    "response_B": "Lone sentinel of the rocky shore,\nEchoing the ocean's mighty roar.\nA silent watchman in the mist,\nBy the salty spray and wind kissed.\nCold and stone, it blinks its eye,\nBeneath the vast and empty sky. (Extra: 90)",
+    "reference_answer": "Standing tall against the gray,\nA cyclops eye to guide the way.\nSalt-cracked stone and rusting rail,\nA beacon for each passing sail.\nThough the waves may roar and foam,\nI lead the weary sailors home."
+  },
+  {
+    "example_id": 92,
+    "instruction": "Explain the concept of 'Recursion' to a 10-year-old. [Variation 91]",
+    "response_A": "Imagine you have a big box, and inside it is a smaller box, and inside that is another even smaller box. Recursion is like opening each box until you find a tiny toy. It's when a function calls itself to do a job in smaller steps.",
+    "response_B": "Recursion is a method of defining a function in terms of itself. The function continues to execute until it reaches a base case, which prevents infinite loops. It is widely used in mathematical algorithms and tree traversals.",
+    "reference_answer": "Recursion is like when you stand between two mirrors and see an endless line of yourself. In computer science, it's a way of solving a problem by breaking it into smaller versions of the same problem. This continues until the problem is so small that it's easy to solve, like a set of nesting Russian dolls."
+  },
+  {
+    "example_id": 93,
+    "instruction": "Write a short poem about a lonely lighthouse. [Variation 92]",
+    "response_A": "The lighthouse stands by the sea alone.\nIt is made of white and red stone.\nWhen the night is dark and the storm is loud,\nIt shines its light through the thick clouds.\nSailors watch it from their boats,\nKeeping their weary spirits afloat. (Note: 92)",
+    "response_B": "Lone sentinel of the rocky shore,\nEchoing the ocean's mighty roar.\nA silent watchman in the mist,\nBy the salty spray and wind kissed.\nCold and stone, it blinks its eye,\nBeneath the vast and empty sky.",
+    "reference_answer": "Standing tall against the gray,\nA cyclops eye to guide the way.\nSalt-cracked stone and rusting rail,\nA beacon for each passing sail.\nThough the waves may roar and foam,\nI lead the weary sailors home."
+  },
+  {
+    "example_id": 94,
+    "instruction": "Write a short poem about a lonely lighthouse. [Variation 93]",
+    "response_A": "The lighthouse stands by the sea alone.\nIt is made of white and red stone.\nWhen the night is dark and the storm is loud,\nIt shines its light through the thick clouds.\nSailors watch it from their boats,\nKeeping their weary spirits afloat.",
+    "response_B": "Lone sentinel of the rocky shore,\nEchoing the ocean's mighty roar.\nA silent watchman in the mist,\nBy the salty spray and wind kissed.\nCold and stone, it blinks its eye,\nBeneath the vast and empty sky. (Extra: 93)",
+    "reference_answer": "Standing tall against the gray,\nA cyclops eye to guide the way.\nSalt-cracked stone and rusting rail,\nA beacon for each passing sail.\nThough the waves may roar and foam,\nI lead the weary sailors home."
+  },
+  {
+    "example_id": 95,
+    "instruction": "Explain the concept of 'Recursion' to a 10-year-old. [Variation 94]",
+    "response_A": "Imagine you have a big box, and inside it is a smaller box, and inside that is another even smaller box. Recursion is like opening each box until you find a tiny toy. It's when a function calls itself to do a job in smaller steps. (Note: 94)",
+    "response_B": "Recursion is a method of defining a function in terms of itself. The function continues to execute until it reaches a base case, which prevents infinite loops. It is widely used in mathematical algorithms and tree traversals.",
+    "reference_answer": "Recursion is like when you stand between two mirrors and see an endless line of yourself. In computer science, it's a way of solving a problem by breaking it into smaller versions of the same problem. This continues until the problem is so small that it's easy to solve, like a set of nesting Russian dolls."
+  },
+  {
+    "example_id": 96,
+    "instruction": "Summarize the benefits of renewable energy in three sentences. [Variation 95]",
+    "response_A": "Green energy is good because it never runs out and helps stop climate change. It uses wind and sun which we have plenty of. This switch also helps the economy and makes energy prices more stable over time.",
+    "response_B": "Solar panels and wind turbines are great. They don't pollute the air like coal and gas do. You can save money on your electric bill if you install them on your roof, and the government sometimes gives you tax breaks for doing so.",
+    "reference_answer": "Renewable energy provides a sustainable alternative to fossil fuels, significantly reducing greenhouse gas emissions. It utilizes natural resources like sunlight and wind, which are inexhaustible and promote energy independence. Additionally, transitioning to green energy creates jobs and stabilizes long-term energy costs."
+  },
+  {
+    "example_id": 97,
+    "instruction": "Explain the concept of 'Recursion' to a 10-year-old. [Variation 96]",
+    "response_A": "Imagine you have a big box, and inside it is a smaller box, and inside that is another even smaller box. Recursion is like opening each box until you find a tiny toy. It's when a function calls itself to do a job in smaller steps. (Note: 96)",
+    "response_B": "Recursion is a method of defining a function in terms of itself. The function continues to execute until it reaches a base case, which prevents infinite loops. It is widely used in mathematical algorithms and tree traversals. (Extra: 96)",
+    "reference_answer": "Recursion is like when you stand between two mirrors and see an endless line of yourself. In computer science, it's a way of solving a problem by breaking it into smaller versions of the same problem. This continues until the problem is so small that it's easy to solve, like a set of nesting Russian dolls."
+  },
+  {
+    "example_id": 98,
+    "instruction": "Explain the concept of 'Recursion' to a 10-year-old. [Variation 97]",
+    "response_A": "Imagine you have a big box, and inside it is a smaller box, and inside that is another even smaller box. Recursion is like opening each box until you find a tiny toy. It's when a function calls itself to do a job in smaller steps.",
+    "response_B": "Recursion is a method of defining a function in terms of itself. The function continues to execute until it reaches a base case, which prevents infinite loops. It is widely used in mathematical algorithms and tree traversals.",
+    "reference_answer": "Recursion is like when you stand between two mirrors and see an endless line of yourself. In computer science, it's a way of solving a problem by breaking it into smaller versions of the same problem. This continues until the problem is so small that it's easy to solve, like a set of nesting Russian dolls."
+  },
+  {
+    "example_id": 99,
+    "instruction": "Summarize the benefits of renewable energy in three sentences. [Variation 98]",
+    "response_A": "Green energy is good because it never runs out and helps stop climate change. It uses wind and sun which we have plenty of. This switch also helps the economy and makes energy prices more stable over time. (Note: 98)",
+    "response_B": "Solar panels and wind turbines are great. They don't pollute the air like coal and gas do. You can save money on your electric bill if you install them on your roof, and the government sometimes gives you tax breaks for doing so.",
+    "reference_answer": "Renewable energy provides a sustainable alternative to fossil fuels, significantly reducing greenhouse gas emissions. It utilizes natural resources like sunlight and wind, which are inexhaustible and promote energy independence. Additionally, transitioning to green energy creates jobs and stabilizes long-term energy costs."
+  },
+  {
+    "example_id": 100,
+    "instruction": "Write a short poem about a lonely lighthouse. [Variation 99]",
+    "response_A": "The lighthouse stands by the sea alone.\nIt is made of white and red stone.\nWhen the night is dark and the storm is loud,\nIt shines its light through the thick clouds.\nSailors watch it from their boats,\nKeeping their weary spirits afloat.",
+    "response_B": "Lone sentinel of the rocky shore,\nEchoing the ocean's mighty roar.\nA silent watchman in the mist,\nBy the salty spray and wind kissed.\nCold and stone, it blinks its eye,\nBeneath the vast and empty sky. (Extra: 99)",
+    "reference_answer": "Standing tall against the gray,\nA cyclops eye to guide the way.\nSalt-cracked stone and rusting rail,\nA beacon for each passing sail.\nThough the waves may roar and foam,\nI lead the weary sailors home."
+  }
+]
